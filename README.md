@@ -42,6 +42,7 @@ This project utilizes a dynamic vision-based system to convert ISL gestures into
 
 ## Model
 - **Gesture Recognition**: MediaPipe Holistic is used to identify hand keypoints and track gestures.
+- ** LSTM and Bi-LSTM is used to identify the word within the Video. After that we convert those words into sentence by using the LLaMA 3.
 - **Text Generation**: LLaMA 3 is employed to form sentences from recognized words.
 
 ## Dataset
@@ -52,7 +53,7 @@ A  ISL-CSLTR  Dataset  used for training and testing the model. Dataset is avail
 - MediaPipe Holistic
 - LSTM
 - Bi-LSTM
-- LLaMA 3
+- LLaMA-3
 - NumPy
 
 ## Contributing
